@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CollegeAttendance.Api/CollegeAttendance.Api.csproj" />
+  <Project Path="CollegeAttendance.Application/CollegeAttendance.Application.csproj" />
+  <Project Path="CollegeAttendance.Domain/CollegeAttendance.Domain.csproj" />
+  <Project Path="CollegeAttendance.Infrastructure/CollegeAttendance.Infrastructure.csproj" />
+</Solution>
